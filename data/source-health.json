@@ -1,7 +1,7 @@
 {
   "Axway": {
     "status": "error",
-    "last_run": "2026-12-04T06:47:35.826Z",
+    "last_run": "2026-12-07T21:25:15.242Z",
     "last_error": "HTTP 404"
   },
   "Fidelity": {
@@ -24,7 +24,7 @@
   },
   "LocalEyes": {
     "status": "error",
-    "last_run": "2026-12-04T06:47:53.288Z",
+    "last_run": "2026-12-07T21:25:31.721Z",
     "last_error": "HTTP 404"
   },
   "Mastercard": {
@@ -34,7 +34,7 @@
   },
   "T-Pro": {
     "status": "error",
-    "last_run": "2026-12-04T06:48:02.735Z",
+    "last_run": "2026-12-07T21:25:40.445Z",
     "last_error": "fetch failed"
   },
   "Nutritics": {
@@ -59,7 +59,7 @@
   },
   "GlobeTech": {
     "status": "error",
-    "last_run": "2026-12-04T06:47:44.746Z",
+    "last_run": "2026-12-07T21:25:23.229Z",
     "last_error": "HTTP 403"
   },
   "Phorest": {
