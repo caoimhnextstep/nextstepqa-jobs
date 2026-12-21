@@ -1,27 +1,27 @@
 {
   "Axway": {
     "last_error": "HTTP 404",
-    "last_checked": "2026-12-15T04:29:31.602Z"
+    "last_checked": "2026-12-21T17:35:00.061Z"
   },
   "BearingPoint": {
     "page_hash": "311bdd1bd8d39601f6d5fc8f83fefc9d",
     "url": "https://www.bearingpoint.com/en-ie/careers/",
-    "last_checked": "2026-12-15T04:29:32.129Z",
-    "last_success": "2026-12-15T04:29:32.129Z",
+    "last_checked": "2026-12-21T17:35:02.590Z",
+    "last_success": "2026-12-21T17:35:02.590Z",
     "job_titles": []
   },
   "Binance": {
     "page_hash": "79262a7fb91d60c61373a27f94e7bc56",
     "url": "https://www.binance.com/en/careers/job-opportunities",
-    "last_checked": "2026-12-15T04:29:32.326Z",
-    "last_success": "2026-12-15T04:29:32.326Z",
+    "last_checked": "2026-12-21T17:35:02.696Z",
+    "last_success": "2026-12-21T17:35:02.696Z",
     "job_titles": []
   },
   "Citi": {
-    "page_hash": "ecaa0aa86890976c6dbe66366d45fae3",
+    "page_hash": "29cc2cabf7b00460381087b3d9b59709",
     "url": "https://jobs.citi.com/search-jobs/ireland",
-    "last_checked": "2026-12-15T04:29:32.582Z",
-    "last_success": "2026-12-15T04:29:32.582Z",
+    "last_checked": "2026-12-21T17:35:03.271Z",
+    "last_success": "2026-12-21T17:35:03.271Z",
     "job_titles": []
   },
   "Fidelity": {
@@ -29,17 +29,17 @@
     "last_checked": "2026-05-15T15:06:20.303Z"
   },
   "Fineos": {
-    "page_hash": "fed31808cb01fd1ca5f89e8127548f9f",
+    "page_hash": "8d459bcd8e1efa494eefc249b99bf567",
     "url": "https://careers.fineos.com/search/?q=quality+assurance",
-    "last_checked": "2026-12-15T04:29:33.966Z",
-    "last_success": "2026-12-15T04:29:33.966Z",
+    "last_checked": "2026-12-21T17:35:04.778Z",
+    "last_success": "2026-12-21T17:35:04.778Z",
     "job_titles": [],
     "last_error": "HTTP 403"
   },
   "GlobeTech": {
     "page_hash": "535c6f2fdc5c7538f4ad99a072373c47",
     "url": "https://www.globetechgroup.com/careers",
-    "last_checked": "2026-12-15T04:29:40.504Z",
+    "last_checked": "2026-12-21T17:35:11.497Z",
     "last_success": "2026-11-02T17:49:21.863Z",
     "job_titles": [],
     "last_error": "HTTP 403"
@@ -51,33 +51,33 @@
   "Kefron": {
     "page_hash": "2a8c92d7216208a138b5a3c14a384c60",
     "url": "https://www.kefron.com/careers",
-    "last_checked": "2026-12-15T04:29:41.307Z",
-    "last_success": "2026-12-15T04:29:41.307Z",
+    "last_checked": "2026-12-21T17:35:12.500Z",
+    "last_success": "2026-12-21T17:35:12.500Z",
     "job_titles": []
   },
   "LocalEyes": {
     "last_error": "HTTP 404",
-    "last_checked": "2026-12-15T04:29:49.208Z"
+    "last_checked": "2026-12-21T17:35:20.330Z"
   },
   "Mastercard": {
     "last_error": "HTTP 404",
-    "last_checked": "2026-12-15T04:29:49.692Z",
-    "page_hash": "b3c3782c7937df4a275f61e56d2e57c2",
+    "last_checked": "2026-12-21T17:35:20.855Z",
+    "page_hash": "89cb8dece290969fde34a3d918b81dd7",
     "url": "https://careers.mastercard.com/us/en/search-results?keywords=quality+assurance&location=Dublin",
-    "last_success": "2026-12-15T04:29:49.692Z",
+    "last_success": "2026-12-21T17:35:20.855Z",
     "job_titles": []
   },
   "Phorest": {
-    "page_hash": "f5e45c64cf816cb308c3057c9ec9ec13",
+    "page_hash": "0472a3983dbe538f31cea610807560dc",
     "url": "https://www.phorest.com/careers",
-    "last_checked": "2026-12-17T14:44:07.889Z",
-    "last_success": "2026-12-17T14:44:07.889Z",
+    "last_checked": "2026-12-21T17:35:23.249Z",
+    "last_success": "2026-12-21T17:35:23.249Z",
     "job_titles": [],
     "last_error": "HTTP 403"
   },
   "T-Pro": {
     "last_error": "fetch failed",
-    "last_checked": "2026-12-17T14:44:23.285Z"
+    "last_checked": "2026-12-21T17:35:29.493Z"
   },
   "Nutritics": {
     "last_error": "HTTP 404",
