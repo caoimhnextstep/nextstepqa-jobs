@@ -70,41 +70,41 @@
   "Phorest": {
     "page_hash": "0472a3983dbe538f31cea610807560dc",
     "url": "https://www.phorest.com/careers",
-    "last_checked": "2026-12-21T17:35:23.249Z",
-    "last_success": "2026-12-21T17:35:23.249Z",
+    "last_checked": "2026-12-24T15:13:33.212Z",
+    "last_success": "2026-12-24T15:13:33.212Z",
     "job_titles": [],
     "last_error": "HTTP 403"
   },
   "T-Pro": {
     "last_error": "fetch failed",
-    "last_checked": "2026-12-21T17:35:29.493Z"
+    "last_checked": "2026-12-24T15:13:48.646Z"
   },
   "Nutritics": {
     "last_error": "HTTP 404",
-    "last_checked": "2026-12-17T14:44:05.835Z"
+    "last_checked": "2026-12-24T15:13:31.710Z"
   },
   "ServiceNow": {
     "last_error": "HTTP 403",
-    "last_checked": "2026-12-17T14:44:10.198Z",
-    "page_hash": "96cdbfacb869dbc6970e213fc220f9ee",
+    "last_checked": "2026-12-24T15:13:35.463Z",
+    "page_hash": "48b2795247b80ef320c9097b197daded",
     "url": "https://careers.servicenow.com/en/jobs/?search=quality&location=Ireland",
-    "last_success": "2026-12-17T14:44:10.198Z",
+    "last_success": "2026-12-24T15:13:35.463Z",
     "job_titles": []
   },
   "Sophos": {
-    "page_hash": "eb058288f37c75d730e6f3c3b0a63d68",
+    "page_hash": "ed4e67dd9faba5aa69d18c3ccb70c8a4",
     "url": "https://www.sophos.com/en-us/company/careers",
-    "last_checked": "2026-12-17T14:44:10.665Z",
-    "last_success": "2026-12-17T14:44:10.665Z",
+    "last_checked": "2026-12-24T15:13:35.832Z",
+    "last_success": "2026-12-24T15:13:35.832Z",
     "job_titles": []
   },
   "State Street": {
     "last_error": "HTTP 404",
-    "last_checked": "2026-12-17T14:44:17.095Z"
+    "last_checked": "2026-12-24T15:13:42.331Z"
   },
   "Transact Campus": {
     "last_error": "HTTP 404",
-    "last_checked": "2026-12-17T14:44:29.906Z",
+    "last_checked": "2026-12-24T15:13:55.189Z",
     "page_hash": "c013cebe63b66e797bfc7622cdecfe9e",
     "url": "https://transactcampus.com/careers",
     "last_success": "2026-11-19T16:55:21.041Z",
@@ -113,22 +113,22 @@
   "Verizon Connect": {
     "page_hash": "8f840a22bbe23cdae590c8ecdcbdc5ce",
     "url": "https://www.verizonconnect.com/ie/careers/",
-    "last_checked": "2026-12-17T14:44:31.286Z",
-    "last_success": "2026-12-17T14:44:31.286Z",
+    "last_checked": "2026-12-24T15:13:56.301Z",
+    "last_success": "2026-12-24T15:13:56.301Z",
     "job_titles": []
   },
   "Workhuman": {
-    "page_hash": "419da3bb12c4f28b0a02a395acb0f628",
+    "page_hash": "30dc0fc402e41682bf6c2582803b5463",
     "url": "https://www.workhuman.com/company/careers/",
-    "last_checked": "2026-12-17T14:44:31.621Z",
-    "last_success": "2026-12-17T14:44:31.621Z",
+    "last_checked": "2026-12-24T15:13:56.562Z",
+    "last_success": "2026-12-24T15:13:56.562Z",
     "job_titles": []
   },
   "Workvivo": {
     "page_hash": "6df5757eb939c3657ddfb57346b6b82a",
     "url": "https://www.workvivo.com/careers",
-    "last_checked": "2026-12-17T14:44:32.550Z",
-    "last_success": "2026-12-17T14:44:32.550Z",
+    "last_checked": "2026-12-24T15:13:56.838Z",
+    "last_success": "2026-12-24T15:13:56.838Z",
     "job_titles": [],
     "last_error": "HTTP 403"
   }

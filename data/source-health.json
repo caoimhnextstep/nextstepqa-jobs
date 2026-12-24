@@ -34,12 +34,12 @@
   },
   "T-Pro": {
     "status": "error",
-    "last_run": "2026-12-21T17:35:29.493Z",
+    "last_run": "2026-12-24T15:13:48.646Z",
     "last_error": "fetch failed"
   },
   "Nutritics": {
     "status": "error",
-    "last_run": "2026-12-17T14:44:05.836Z",
+    "last_run": "2026-12-24T15:13:31.710Z",
     "last_error": "HTTP 404"
   },
   "ServiceNow": {
@@ -49,12 +49,12 @@
   },
   "State Street": {
     "status": "error",
-    "last_run": "2026-12-17T14:44:17.095Z",
+    "last_run": "2026-12-24T15:13:42.331Z",
     "last_error": "HTTP 404"
   },
   "Transact Campus": {
     "status": "error",
-    "last_run": "2026-12-17T14:44:29.906Z",
+    "last_run": "2026-12-24T15:13:55.189Z",
     "last_error": "HTTP 404"
   },
   "GlobeTech": {
